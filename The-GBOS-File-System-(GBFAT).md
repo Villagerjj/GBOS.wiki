@@ -18,14 +18,14 @@ FAT format:
 | Flags      | File Size (in blocks) | File type | File Name | (Optional) Icon |
 | --- | --- | --- | --- | --- |
 | 1 byte      | 1 byte  | 1 byte  | 13 bytes | 1 byte - read desc |
-| 0 - read permission
-1 - write permission
-2 - execute permission
-3 - hidden
-4 - multi-bank
-5 - compressed
-6 - custom icon
-7 - custom/redundant      | 1 block is 256 bytes      |  $00 - empty
+| 0. - read permission
+1. - write permission
+2. - execute permission
+3. - hidden
+4. - multi-bank
+5. - compressed
+6. - custom icon
+7. - custom/redundant      | 1 block is 256 bytes      |  $00 - empty
 $01 - Folder
 $02 - Text
 $03 - Image
