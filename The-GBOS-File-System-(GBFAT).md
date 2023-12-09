@@ -1,12 +1,11 @@
-# File System Documentation
+### Notices
+ZealFS will be considered in the future.
+
+Consideration is given to dropping the name down to 4 characters, making the FAT take up only 2KB. However, my goal is to have at least an 8-char file number. I am planning on making a separate file system that offers very little customization.
 
 ## Introduction
 
-ZealFS will be considered in the future.
-
-Consideration is given to dropping the name down to 4 characters, making the FAT take up only 2KB. The goal is to have at least an 8-char file number.
-
-GBOS’ default filesystem provides a mix of customization and simplicity, using a modified version of the FAT file system.
+GBOS’ default file system provides a mix of customization and simplicity, using a modified version of the FAT file system.
 
 ## File System Overview
 
