@@ -23,29 +23,25 @@ SRAM (Static Random-Access Memory) is utilized in GBOS to store data, and it's o
 
 One example scenario involves having 500 blocks on a 128-kilobyte SRAM chip. To calculate the total number of blocks, you can use the following formula:
 
-Total Blocks = \frac{\text{SRAM Size}}{\text{Block Size}} \]
+Total Blocks = SRAM Size / Block Size
 
 In the given example:
 
-[ \text{Total Blocks} = \frac{128 \, \text{KB}}{256 \, \text{bytes}} \]
-
-[ \text{Total Blocks} = 500 \, \text{blocks} \]
+Total Blocks = 128 KB / 256 bytes = 500 blocks
 
 #### Blocks Reserved for FAT
 
-In GBOS, a portion of SRAM is reserved for the File Allocation Table (FAT), which is a crucial data structure for managing files and directories. Let's say, for instance, that the FAT requires 16 blocks. This value may vary based on your specific implementation.
+In GBOS, a portion of SRAM is reserved for the File Allocation Table (FAT), a crucial data structure for managing files and directories. Let's say, for instance, that the FAT requires 16 blocks. This value may vary based on your specific implementation.
 
 #### Effective Data Blocks
 
 After reserving blocks for the FAT, the effective number of blocks available for data storage can be calculated:
 
-\[ \text{Effective Data Blocks} = \text{Total Blocks} - \text{Blocks Reserved for FAT} \]
+Effective Data Blocks = Total Blocks - Blocks Reserved for FAT
 
 In the given example:
 
-\[ \text{Effective Data Blocks} = 500 \, \text{blocks} - 16 \, \text{blocks} \]
-
-\[ \text{Effective Data Blocks} = 484 \, \text{blocks} \]
+Effective Data Blocks = 500 blocks - 16 blocks = 484 blocks
 
 ### Block Usage and File System
 
