@@ -1,7 +1,7 @@
 ### Notices
 ZealFS will be considered in the future.
 
-Consideration is given to dropping the max file name down to 4 characters, making the FAT take up only 2KB. However, my goal is to have at least an 8-char file number. I could make a separate file system that offers very little customization, all in the name of speed.
+Consideration is given to dropping the max file name down to 4 characters, making the FAT take up only 2KB. However, my goal is to have at least an 8-char file number. I could make a separate file system that offers very little customization, all in the name of speed and compression.
 
 ## Introduction
 
@@ -13,14 +13,48 @@ GBOS’ default file system provides a mix of customization and simplicity, usin
 - Each entry in the FAT is 16 bytes.
 - The FAT will only take up a max of 4KB, leaving enough space for 256 file/folder entries.
 
-## SRAM Configuration
+### SRAM Configuration
 
-- SRAM is divided into 256-byte blocks for 500 blocks on a 128-kb SRAM chip.
-- This is approximately 484 blocks if we subtract the size of the FAT.
+SRAM (Static Random-Access Memory) is utilized in GBOS to store data, and it's organized into blocks. Each block is 256 bytes in size.
 
-## Block Handling
+### Block Calculation
 
-- Any file that goes past block 125 in its own bank is flagged, indicating the kernel to check for the end of a bank.
+#### Total Blocks on SRAM
+
+One example scenario involves having 500 blocks on a 128-kilobyte SRAM chip. To calculate the total number of blocks, you can use the following formula:
+
+\[ \text{Total Blocks} = \frac{\text{SRAM Size}}{\text{Block Size}} \]
+
+In the given example:
+
+\[ \text{Total Blocks} = \frac{128 \, \text{KB}}{256 \, \text{bytes}} \]
+
+\[ \text{Total Blocks} = 500 \, \text{blocks} \]
+
+#### Blocks Reserved for FAT
+
+In GBOS, a portion of SRAM is reserved for the File Allocation Table (FAT), which is a crucial data structure for managing files and directories. Let's say, for instance, that the FAT requires 16 blocks. This value may vary based on your specific implementation.
+
+#### Effective Data Blocks
+
+After reserving blocks for the FAT, the effective number of blocks available for data storage can be calculated:
+
+\[ \text{Effective Data Blocks} = \text{Total Blocks} - \text{Blocks Reserved for FAT} \]
+
+In the given example:
+
+\[ \text{Effective Data Blocks} = 500 \, \text{blocks} - 16 \, \text{blocks} \]
+
+\[ \text{Effective Data Blocks} = 484 \, \text{blocks} \]
+
+### Block Usage and File System
+
+In the GBOS file system, files are allocated in these blocks. The kernel keeps track of file positions within these blocks, and additional considerations, such as flagging when a file extends past block 125 in its own bank, are implemented for efficient file management.
+
+Understanding the block configuration is essential for managing storage and ensuring the seamless functioning of the GBOS file system.
+
+This block handling mechanism allows for efficient data storage and retrieval, contributing to the overall functionality of GBOS.
+
 
 ## FAT Format
 
