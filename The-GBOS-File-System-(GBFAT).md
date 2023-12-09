@@ -31,7 +31,8 @@ Total Blocks = 128 KB / 256 bytes = 500 blocks
 
 #### Blocks Reserved for FAT
 
-In GBOS, a portion of SRAM is reserved for the File Allocation Table (FAT), a crucial data structure for managing files and directories. Let's say, for instance, that the FAT requires 16 blocks. This value may vary based on your specific implementation.
+In GBOS, a portion of SRAM is reserved for the File Allocation Table (FAT), a crucial data structure for managing files and directories. 
+the FAT requires 16 blocks (4kb). 
 
 #### Effective Data Blocks
 
