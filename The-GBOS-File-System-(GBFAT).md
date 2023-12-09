@@ -53,9 +53,15 @@ The FAT format includes the following fields:
 - $04 - Program
 - $05 - Variable
 
-Anything not on this list will be compared to an external table defined in a system directory (No different cases, A-Z, 0-9). This allows for 2.3107896 E+9 different file names.
+Anything not on this list will be compared to an external table defined in a system directory (No different cases, A-Z, 0-9). 
 
-If enabled in the flags, the kernel will use the last byte of the filename as the Icon FAT index. This leads to an image file in the FAT, which will be used for the icon of the file.
+### File Names:
+There is a max of 13 characters per file name, this drops down to 12 if using a custom icon.
+if no custom icon is provided, the default icon for that file type will be used.
+This allows for 2.3107896 E+9 different file names.
+
+### Icon FAT index:
+If enabled in the flags, the kernel will use the last byte of the filename as the Icon FAT index. This leads to an image file in the FAT, which will be used for the icon of the file. this drops the max chars of the file name down to 12.
 
 ## Folders
 
