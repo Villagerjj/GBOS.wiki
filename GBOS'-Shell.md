@@ -1,5 +1,3 @@
-# Shell Documentation
-
 The Shell in GBOS is a command-line interface that serves as a text-based version of the entire operating system. However, in GBOS, the Shell is designed to be fully operational using only 8 buttons.
 
 ## User Interface
