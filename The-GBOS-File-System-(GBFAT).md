@@ -16,6 +16,7 @@ Any file that goes past block 125 in its own bank is flagged, so when reading, t
 
 FAT format:
 | Flags      | File Size (in blocks) | File type | File Name | (Optional) Icon |
+| --- | --- | --- | --- | --- |
 | 1 byte      | 1 byte  | 1 byte  | 13 bytes | 1 byte - read desc |
 | 0 - read permission
 1 - write permission
