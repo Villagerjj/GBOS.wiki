@@ -1,7 +1,7 @@
 ### Notices
 ZealFS will be considered in the future.
 
-Consideration is given to dropping the max file name down to 4 characters, making the FAT take up only 2KB. However, my goal is to have at least an 8-char file number. I am planning on making a separate file system that offers very little customization.
+Consideration is given to dropping the max file name down to 4 characters, making the FAT take up only 2KB. However, my goal is to have at least an 8-char file number. I could make a separate file system that offers very little customization, all in the name of speed.
 
 ## Introduction
 
