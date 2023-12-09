@@ -23,7 +23,7 @@ SRAM (Static Random-Access Memory) is utilized in GBOS to store data, and it's o
 
 One example scenario involves having 500 blocks on a 128-kilobyte SRAM chip. To calculate the total number of blocks, you can use the following formula:
 
-[ \text{Total Blocks} = \frac{\text{SRAM Size}}{\text{Block Size}} \]
+Total Blocks = \frac{\text{SRAM Size}}{\text{Block Size}} \]
 
 In the given example:
 
