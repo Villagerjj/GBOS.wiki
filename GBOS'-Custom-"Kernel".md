@@ -1,3 +1,7 @@
+### Notices
+
+after seeing https://github.com/decrazyo/lng-fds LUnix getting ported to the Famicom, I might move that kernel over to this project, that would probably remove most of the ASM work from this project. 
+
 ## Overview
 
 The kernel is a critical component of the OS and is stored in ROM. It serves multiple functions, including handling I/O requests, managing filesystem access, and acting as the bootloader.
