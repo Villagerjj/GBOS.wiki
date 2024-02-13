@@ -7,22 +7,16 @@
 The goals of the GBOS project are as follows:
 
 1. **Learn How an OS Works:**
-   - Gain insights into the functioning of operating systems.
+   - my first goal is to actually learn how a kernel works, and then remove as much unneeded functionality as possible 
 
 2. **Create a Scale-able System:**
-   - Develop a system that can adapt to different types of MBC (Memory Bank Controller) cartridges.
+   - my next goal is to make this OS adapt to different types of MBC (Memory Bank Controller) cartridges, to make full use of both system memory, and cartridge memory
 
-3. **Build a Simple Yet Fully Featured OS:**
-   - Strive for simplicity without compromising essential features.
+3. **Design an Efficient and Customizable File System:**
+   - my third goal is to develop a file system that is both efficient in storage usage and also provides customization.
 
-4. **Design an Efficient and Customizable File System:**
-   - Develop a file system that is both efficient and easily customizable.
-
-5. **Implement Easy Program Downloads:**
-   - Establish a user-friendly mechanism for downloading and installing new programs onto the OS.
-
-6. **Extend to the Nintendo Gameboy:**
-   - Adapt all of the above goals to work seamlessly on the Nintendo Gameboy.
+4. **Implement Easy Program Downloads:**
+   - my final, maybe not so important goal, is to make a program that uses a USB-GB link cable for downloading and installing new programs onto the OS.
 
 ## Basic Structure
 
@@ -39,7 +33,7 @@ In order of most privileged to least:
 
 ## Features
 
-- **Basic FAT File System:**
+- **Basic FAT Based File System:**
   - Support for directories, file names, permissions, and custom icons.
 
 **NOTICE:** This documentation is continually evolving as the project progresses. Stay tuned for updates!
